@@ -1,0 +1,110 @@
+[
+    {
+      "id": 1,
+      "title": "Getting Started with React",
+      "content": "React is a popular JavaScript library for building user interfaces. It was developed by Facebook.",
+      "createdAt": "2023-04-15",
+      "tags": ["react", "javascript", "frontend"],
+      "userid": 1,
+      "imageUrl": "https://example.com/images/react.jpg"
+    },
+    {
+      "id": 2,
+      "title": "TypeScript Best Practices",
+      "content": "TypeScript adds optional static typing to JavaScript and helps catch errors early.",
+      "createdAt": "2023-05-20",
+      "tags": ["typescript", "javascript", "development"],
+      "userid": 2,
+      "imageUrl": null
+    },
+    {
+      "id": 3,
+      "title": "Introduction to Next.js",
+      "content": "Next.js is a React framework that enables server-side rendering and static site generation.",
+      "createdAt": "2023-06-10",
+      "tags": ["nextjs", "react", "frontend"],
+      "userid": 3,
+      "imageUrl": "https://example.com/images/nextjs.jpg"
+    },
+    {
+      "id": 4,
+      "title": "CSS Grid Layout",
+      "content": "CSS Grid Layout is a two-dimensional layout system designed for user interface design.",
+      "createdAt": "2023-07-05",
+      "tags": ["css", "frontend", "design"],
+      "userid": 1,
+      "imageUrl": null
+    },
+    {
+      "id": 5,
+      "title": "JavaScript Promises",
+      "content": "Promises are objects representing the eventual completion or failure of an asynchronous operation.",
+      "createdAt": "2023-08-15",
+      "tags": ["javascript", "async"],
+      "userid": 2,
+      "imageUrl": null
+    },
+    {
+      "id": 6,
+      "title": "Node.js Fundamentals",
+      "content": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine.",
+      "createdAt": "2023-09-01",
+      "tags": ["nodejs", "javascript", "backend"],
+      "userid": 3,
+      "imageUrl": "https://example.com/images/nodejs.jpg"
+    },
+    {
+      "id": 7,
+      "title": "GraphQL vs REST",
+      "content": "Comparing GraphQL and REST API approaches for modern web applications.",
+      "createdAt": "2023-09-20",
+      "tags": ["api", "graphql", "rest"],
+      "userid": 1,
+      "imageUrl": null
+    },
+    {
+      "id": 8,
+      "title": "State Management with Redux",
+      "content": "Redux is a predictable state container for JavaScript apps.",
+      "createdAt": "2023-10-10",
+      "tags": ["redux", "react", "state-management"],
+      "userid": 2,
+      "imageUrl": "https://example.com/images/redux.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Progressive Web Apps",
+      "content": "Progressive Web Apps deliver app-like experiences on the web with offline capabilities.",
+      "createdAt": "2023-10-25",
+      "tags": ["pwa", "web", "mobile"],
+      "userid": 3,
+      "imageUrl": null
+    },
+    {
+      "id": 10,
+      "title": "Containerization with Docker",
+      "content": "Docker allows you to package your application with all of its dependencies into a standardized unit.",
+      "createdAt": "2023-11-05",
+      "tags": ["docker", "devops", "containers"],
+      "userid": 1,
+      "imageUrl": "https://example.com/images/docker.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Serverless Architecture",
+      "content": "Serverless computing allows you to build and run applications without managing servers.",
+      "createdAt": "2023-11-15",
+      "tags": ["serverless", "cloud", "architecture"],
+      "userid": 2,
+      "imageUrl": null
+    },
+    {
+      "id": 12,
+      "title": "Web Accessibility",
+      "content": "Making web applications accessible to people with disabilities is essential for inclusive design.",
+      "createdAt": "2023-12-01",
+      "tags": ["accessibility", "a11y", "web"],
+      "userid": 3,
+      "imageUrl": null
+    }
+]
