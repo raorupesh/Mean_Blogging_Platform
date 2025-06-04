@@ -1,70 +1,104 @@
-# Mean – Medium-like Blogging Platform
+# Mean
 
-**Version:** 0.1.0  
-**Status:** Development  
-**Authors:** Rupeshwar Rao, Karthikeya Panangipalli, Meher Sukthi Buruguru, Nandan Varma Pericharla, Vamshi Toramamidi
-**Course Title**: CPSC 5200-01 Software Architecture and Design 25WQ 
+A Medium-like blogging platform with authentication and call scheduling features built with Next.js, Neon PostgreSQL, and Resend.
 
----
+## Features
 
-## 🚀 Overview
+- **User Authentication**: Sign up, login, and profile management
+- **Blog Posts**: Create, read, update, and delete blog posts with markdown support
+- **Call Scheduling**: Schedule calls with authors and receive email notifications
+- **API Documentation**: Swagger/OpenAPI documentation for all APIs
+- **Comments System**: Add, edit, and delete comments on posts
+- **Bookmarking**: Save and organize favorite posts
+- **User Profiles**: View author profiles and their published content
+- **Responsive Design**: Mobile-friendly interface with adaptive layout
+- **Rich Text Editor**: Markdown editor with preview functionality
+- **Image Upload**: Support for post cover images via UploadThing
+- **Real-time Feedback**: Toast notifications for user actions
+- **Tags System**: Categorize and filter posts by tags
 
-Mean is a full-featured, web-based blogging platform inspired by Medium. It empowers content creators to write rich-markdown articles, engage with readers through comments and bookmarks, and schedule one-on-one calls with their audience.
+## Tech Stack
 
----
+- **Frontend**: Next.js 14 with App Router, React 18, TypeScript, Tailwind CSS
+- **Backend**: Next.js API Routes, Middleware for authentication
+- **Database**: Neon PostgreSQL with Drizzle ORM
+- **Authentication**: JWT-based authentication with HTTP-only cookies
+- **Email**: Resend for transactional emails
+- **State Management**: React Context API and Hooks
+- **UI Components**: shadcn/ui components with Radix UI primitives
+- **Media Storage**: UploadThing for image uploads
+- **Documentation**: Swagger/OpenAPI for API documentation
+- **Styling**: TailwindCSS with custom theme, CSS variables for dark/light mode
+- **Forms**: React Hook Form for form validation and submission
 
-## ✨ Features
+## Getting Started
 
-- **User Management**: Register, login, manage profile, and set call availability.
-- **Content Management**: Create, edit, publish posts with markdown editor, tags, and cover images.
-- **Social Interaction**: Comment on posts (threaded), bookmark favorites.
-- **Call Scheduling**: Readers can request 15/30-minute calls with authors; authors can confirm/decline.
-- **Administration**: Flag content, moderate users, basic analytics.
+### Prerequisites
 
----
+- Node.js 18+
+- Neon PostgreSQL database
+- Resend API key
 
-## 🛠️ Tech Stack
+### Environment Variables
 
-| Layer               | Technology                        |
-| ------------------- | --------------------------------- |
-| Frontend            | Next.js 14 (App Router), React    |
-| Backend             | Next.js API Routes, TypeScript    |
-| Database            | Neon PostgreSQL (Serverless)      |
-| ORM                 | Drizzle ORM                       |
-| Styling             | Tailwind CSS, Shadcn/UI, Radix UI |
-| File Uploads        | UploadThing API                   |
-| Emails              | Resend API                        |
-| Hosting             | Vercel (CDN, Edge Functions)      |
+Create a `.env.local` file with the following variables:
 
----
+\`\`\`
+DATABASE_URL=your_neon_database_url
+RESEND_API_KEY=your_resend_api_key
+JWT_SECRET=your_jwt_secret
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+\`\`\`
 
-## 🏗️ Architecture Highlights
+### Installation
 
-- **Monolithic Next.js codebase** (SSR + API Routes)
-- **API-First Design**: Scalable REST API for web + future mobile clients
-- **Layered Architecture**: UI → Application Logic → API Layer → Data Access
-- **Security**: JWT Auth (cookies), CSRF protection, Helmet, CSP headers
-- **Accessibility**: WCAG 2.1 AA compliance, keyboard navigation, aria-labels
-- **Scalability**: Horizontal auto-scaling, stateless functions, edge CDN
+1. Clone the repository
+2. Install dependencies:
+   \`\`\`
+   npm install
+   \`\`\`
+3. Run the development server:
+   \`\`\`
+   npm run dev
+   \`\`\`
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
----
+## API Documentation
 
-## 🗄️ Database Schema (Neon PostgreSQL)
+The API documentation is available at [http://localhost:3000/api-docs](http://localhost:3000/api-docs) when running the application.
 
-| Table         | Fields                                                  |
-| ------------- | ------------------------------------------------------- |
-| `users`       | id, name, email, password, bio, timestamps              |
-| `posts`       | id, title, content, userId, tags, imageUrl, timestamps |
-| `comments`    | id, postId, userId, content, timestamps                 |
-| `bookmarks`   | userId, postId, createdAt                               |
-| `callRequests`| id, authorId, requesterId, email, date, time, status    |
+## Deployment
 
----
+This project can be deployed on Vercel:
 
-## 📦 Deployment
+1. Push your code to a GitHub repository
+2. Import the repository in Vercel
+3. Configure the environment variables
+4. Deploy
 
-- Hosted on Vercel (CDN + Edge)
-- Serverless architecture for API + database
-- One-click preview deployments per pull request
+## Requirements
+- [x] Your system should at least have a web-based user interface.
 
----
+- [x] Your system should provide at least one form to query data (text, video, profile, etc.) from the system.
+E.g., query text/photo/items using keywords, categories, etc.
+
+- [x] Your system should provide at least one page to display a specific entity.
+E.g., display the home page and the timeline for a user, etc.
+You system must store data with at least one type of relational database.
+E.g., MySQL, PostgreSQL, etc.
+
+- [x] You should design the data model and the schema for the database.
+- [x] You are free to also use other type of databases/storage if needed, but you must use at least one type of relational database.
+
+- [x] Your system should provide at least one form to create, update, and delete data (text, video, profile, etc.) in the system.
+E.g., create, update, and delete text/photo/items using keywords, categories, etc.
+
+- [x] Your system should provide APIs via HTTP for potential third-party applications.
+
+- [x] APIs should also be documented, preferably available alongside the API itself (think swagger/ OpenAPI)
+Your system should support user authentication and authorization.
+E.g., user login, user registration, etc.
+
+## License
+
+MIT
