@@ -98,7 +98,3 @@ E.g., create, update, and delete text/photo/items using keywords, categories, et
 - [x] APIs should also be documented, preferably available alongside the API itself (think swagger/ OpenAPI)
 Your system should support user authentication and authorization.
 E.g., user login, user registration, etc.
-
-## License
-
-MIT
