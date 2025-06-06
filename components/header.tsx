@@ -1,8 +1,8 @@
-"use client"
-
 import Link from "next/link"
+import { redirect } from "next/navigation"
 import { Button } from "@/components/ui/button"
-import { useToast } from "@/hooks/use-toast"
+import { toast } from "sonner"
+import { clearAuthCookie, getCurrentUser } from "@/lib/auth"
 
 interface User {
   id: number
@@ -10,28 +10,17 @@ interface User {
   email: string
 }
 
-export function Header() {
-  // const user = await getCurrentUser()
-  const toast = useToast()
+export async function Header() {
+  const user = await getCurrentUser()
 
-  // temp user
-  const user: User = {
-    id: 1,
-    name: "nandan",
-    email: "contact@nandan.fyi"
-  }
-
-  const handleLogout = () => {
-    // logic to handle logout
-    // e.g., clear session, redirect to login page, etc.
-    toast.toast({
-      title: "Logged out",
-      description: "You have been logged out successfully."
-  });
+  const handleLogout = async () => {
+    "use server"
+    await clearAuthCookie()
+    redirect("/")
   }
 
   return (
-    <header className="sticky top-0 z-10 border-b bg-white/70 backdrop-blur-sm shadow-sm">
+    <header className="sticky top-0 z-10 border-b bg-white/70 backdrop-blur-xs shadow-xs">
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">        <Link href="/" className="text-2xl font-bold">
         Mean
       </Link>
@@ -53,14 +42,14 @@ export function Header() {
                   <Link href={`/users/${user.id}`} className="hover:text-gray-600">
                     Profile
                   </Link>
-                  <Button variant="ghost" onClick={handleLogout}>
+                  <Button variant="neutral" onClick={handleLogout}>
                     Logout
                   </Button>
                 </div>
               </>
             ) : (
               <Link href="/auth">
-                <Button className="shadow-sm hover:shadow transition-shadow">Sign In</Button>
+                <Button>Sign In</Button>
               </Link>
             )}
 
