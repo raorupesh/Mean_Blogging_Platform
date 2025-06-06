@@ -35,7 +35,7 @@ export function Search() {
 
   return (
     <form onSubmit={handleSearch} className="flex gap-2 w-full max-w-md">
-      <div className="relative flex-grow">
+      <div className="relative grow">
         <SearchIcon className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
         <Input
           type="search"
