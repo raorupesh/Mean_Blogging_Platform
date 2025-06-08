@@ -11,7 +11,7 @@ export default async function CallActionPage({
   const { id, action } = await params
   const callId = Number.parseInt(id)
 
-  if (isNaN(callId) || (action !== "confirm" && action !== "decline")) {
+  if (isNaN(callId) || (action !== "confirmed" && action !== "declined")) {
     notFound()
   }
 

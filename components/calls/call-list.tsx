@@ -107,13 +107,13 @@ export async function CallList({ currentUserId }: { currentUserId: number }) {
                   <div className="mt-6 pt-4 border-t border-gray-200">
                     <p className="text-sm font-medium mb-3 text-gray-700">Respond to this call request:</p>
                     <div className="flex gap-3">
-                      <Link href={`/calls/${call.id}/confirm`} className="flex-1">
+                      <Link href={`/calls/${call.id}/confirmed`} className="flex-1">
                         <Button variant="default" size="sm" className="w-full bg-green-600 hover:bg-green-700 text-white border-green-600">
                           <Check className="h-4 w-4" />
                           Accept Call
                         </Button>
                       </Link>
-                      <Link href={`/calls/${call.id}/decline`} className="flex-1">
+                      <Link href={`/calls/${call.id}/declined`} className="flex-1">
                         <Button variant="neutral" size="sm" className="w-full bg-red-50 hover:bg-red-100 text-red-700 border-red-300">
                           <X className="h-4 w-4" />
                           Decline Call

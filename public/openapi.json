@@ -725,8 +725,8 @@
             "schema": {
               "type": "string",
               "enum": [
-                "confirm",
-                "decline"
+                "confirmed",
+                "declined"
               ]
             }
           }

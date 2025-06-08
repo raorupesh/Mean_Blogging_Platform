@@ -20,7 +20,7 @@ import { EmailService } from "@/services/EmailService"
  *         required: true
  *         schema:
  *           type: string
- *           enum: [confirm, decline]
+ *           enum: [confirmed, declined]
  *     responses:
  *       200:
  *         description: Call request updated successfully
@@ -49,7 +49,7 @@ export async function POST(request: NextRequest, { params }: { params: { id: str
       return NextResponse.json({ error: "Invalid call request ID" }, { status: 400 })
     }
 
-    if (action !== "confirm" && action !== "decline") {
+    if (action !== "confirmed" && action !== "declined") {
       return NextResponse.json({ error: "Invalid action" }, { status: 400 })
     }
 
@@ -72,7 +72,7 @@ export async function POST(request: NextRequest, { params }: { params: { id: str
     }
 
     // Update call request status
-    const status = action === "confirm" ? "confirmed" : "declined"
+    const status = action === "confirmed" ? "confirmed" : "declined"
 
     const updatedCallRequest = await CallService.updateCallRequest(callId, {
       status,
