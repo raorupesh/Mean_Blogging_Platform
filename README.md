@@ -1,100 +1,129 @@
-# Mean
+# 📝 Mean — A Medium-like Blogging Platform  
 
-A Medium-like blogging platform with authentication and call scheduling features built with Next.js, Neon PostgreSQL, and Resend.
+A modern **blogging platform** built with **Next.js 14, Neon PostgreSQL, and Resend**, featuring **authentication, call scheduling, and a clean developer experience**.  
 
-## Features
+🚀 Designed with scalability, user experience, and clean architecture in mind — this project demonstrates full-stack engineering skills across **frontend, backend, database design, API development, and deployment**.  
 
-- **User Authentication**: Sign up, login, and profile management
-- **Blog Posts**: Create, read, update, and delete blog posts with markdown support
-- **Call Scheduling**: Schedule calls with authors and receive email notifications
-- **API Documentation**: Swagger/OpenAPI documentation for all APIs
-- **Comments System**: Add, edit, and delete comments on posts
-- **Bookmarking**: Save and organize favorite posts
-- **User Profiles**: View author profiles and their published content
-- **Responsive Design**: Mobile-friendly interface with adaptive layout
-- **Rich Text Editor**: Markdown editor with preview functionality
-- **Image Upload**: Support for post cover images via UploadThing
-- **Real-time Feedback**: Toast notifications for user actions
-- **Tags System**: Categorize and filter posts by tags
+---
 
-## Tech Stack
+## ✨ Features  
 
-- **Frontend**: Next.js 14 with App Router, React 18, TypeScript, Tailwind CSS
-- **Backend**: Next.js API Routes, Middleware for authentication
-- **Database**: Neon PostgreSQL with Drizzle ORM
-- **Authentication**: JWT-based authentication with HTTP-only cookies
-- **Email**: Resend for transactional emails
-- **State Management**: React Context API and Hooks
-- **UI Components**: shadcn/ui components with Radix UI primitives
-- **Media Storage**: UploadThing for image uploads
-- **Documentation**: Swagger/OpenAPI for API documentation
-- **Styling**: TailwindCSS with custom theme, CSS variables for dark/light mode
-- **Forms**: React Hook Form for form validation and submission
+- 🔐 **User Authentication** – Sign up, log in, and manage profiles securely with JWT & cookies  
+- 📰 **Blog Posts** – Create, read, update, and delete posts with **Markdown support**  
+- 📅 **Call Scheduling** – Schedule calls with authors + get email notifications  
+- 💬 **Comment System** – Add, edit, and delete comments on posts  
+- 🔖 **Bookmarking** – Save and organize your favorite posts  
+- 👤 **User Profiles** – Explore author details and their published content  
+- 🏷️ **Tags System** – Categorize and filter posts by tags  
+- 🖼️ **Image Uploads** – Upload cover images with **UploadThing**  
+- 🖊️ **Rich Text Editor** – Markdown editor with live preview  
+- 📲 **Responsive Design** – Mobile-first, adaptive UI with **TailwindCSS**  
+- ⚡ **Real-time Feedback** – Toast notifications for actions  
+- 📜 **API Documentation** – **Swagger/OpenAPI** docs available in-app  
 
-## Getting Started
+---
 
-### Prerequisites
+## 🛠️ Tech Stack  
 
-- Node.js 18+
-- Neon PostgreSQL database
-- Resend API key
+**Frontend:**  
+- ⚛️ [Next.js 14 (App Router)](https://nextjs.org/) + React 18  
+- 🎨 [TailwindCSS](https://tailwindcss.com/) with custom dark/light theme  
+- 🧩 [shadcn/ui](https://ui.shadcn.com/) + [Radix UI](https://www.radix-ui.com/)  
+- ✅ [React Hook Form](https://react-hook-form.com/) for form validation  
 
-### Environment Variables
+**Backend & APIs:**  
+- 🛠️ Next.js API Routes & Middleware  
+- 🗄️ [Drizzle ORM](https://orm.drizzle.team/) with [Neon PostgreSQL](https://neon.tech/)  
+- 🔑 JWT-based auth with **HTTP-only cookies**  
+- 📧 [Resend](https://resend.com/) for transactional emails  
+- 📜 Swagger/OpenAPI for auto-generated API documentation  
 
-Create a `.env.local` file with the following variables:
+**Other:**  
+- 🖼️ [UploadThing](https://uploadthing.com/) for media storage  
+- ⚡ Context API + React Hooks for state management  
 
-\`\`\`
-DATABASE_URL=your_neon_database_url
-RESEND_API_KEY=your_resend_api_key
-JWT_SECRET=your_jwt_secret
-NEXT_PUBLIC_APP_URL=http://localhost:3000
-\`\`\`
+---
 
-### Installation
+## 🗂️ Database & Data Model  
 
-1. Clone the repository
-2. Install dependencies:
-   \`\`\`
-   npm install
-   \`\`\`
-3. Run the development server:
-   \`\`\`
-   npm run dev
-   \`\`\`
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
+- Relational DB: **PostgreSQL (Neon)**  
+- Designed schema for **users, posts, comments, tags, bookmarks, and calls**  
+- Ensures **data integrity**, **relationships**, and efficient **querying**  
 
-## API Documentation
+---
 
-The API documentation is available at [http://localhost:3000/api-docs](http://localhost:3000/api-docs) when running the application.
+## 🚀 Getting Started  
 
-## Deployment
+### ✅ Prerequisites  
+- Node.js 18+  
+- Neon PostgreSQL Database  
+- Resend API Key  
 
-This project can be deployed on Vercel:
 
-1. Push your code to a GitHub repository
-2. Import the repository in Vercel
-3. Configure the environment variables
-4. Deploy
+### 🖥️ Installation
 
-## Requirements
-- [x] Your system should at least have a web-based user interface.
+```bash
+# Clone repository
+git clone https://github.com/yourusername/mean-blog.git  
 
-- [x] Your system should provide at least one form to query data (text, video, profile, etc.) from the system.
-E.g., query text/photo/items using keywords, categories, etc.
+# Install dependencies
+npm install  
 
-- [x] Your system should provide at least one page to display a specific entity.
-E.g., display the home page and the timeline for a user, etc.
-You system must store data with at least one type of relational database.
-E.g., MySQL, PostgreSQL, etc.
+# Run development server
+npm run dev  
+```
 
-- [x] You should design the data model and the schema for the database.
-- [x] You are free to also use other type of databases/storage if needed, but you must use at least one type of relational database.
+Now open 👉 [http://localhost:3000](http://localhost:3000)
 
-- [x] Your system should provide at least one form to create, update, and delete data (text, video, profile, etc.) in the system.
-E.g., create, update, and delete text/photo/items using keywords, categories, etc.
+---
 
-- [x] Your system should provide APIs via HTTP for potential third-party applications.
+Includes:
 
-- [x] APIs should also be documented, preferably available alongside the API itself (think swagger/ OpenAPI)
-Your system should support user authentication and authorization.
-E.g., user login, user registration, etc.
+* 🔑 Authentication APIs
+* 📰 Post CRUD APIs
+* 💬 Comment APIs
+* 📅 Call Scheduling APIs
+
+---
+
+## 🌍 Deployment
+
+Easily deployable to **Vercel**:
+
+1. Push repo to GitHub
+2. Import project into Vercel
+3. Configure environment variables
+4. Deploy 🎉
+
+---
+
+## ✅ Project Requirements Covered
+
+* 🌐 Web-based **responsive UI**
+* 🔎 Query posts & users with **forms & tags**
+* 📄 Entity pages (e.g., **user profiles, posts**)
+* 🗄️ Uses **PostgreSQL (relational DB)**
+* ✍️ Create, update, delete data (posts, comments, bookmarks)
+* 🔑 User authentication & authorization
+* 🔗 REST APIs with **Swagger/OpenAPI docs**
+
+---
+
+## 🎯 Why This Project Stands Out
+
+This project is not just a blog clone — it showcases **real-world full-stack engineering**:
+
+* ✅ End-to-end product mindset (frontend, backend, DB, APIs, deployment)
+* ✅ Clean code with **TypeScript, React, and Next.js 14 App Router**
+* ✅ Practical integrations (**Resend, UploadThing, Neon, Swagger**)
+* ✅ Professional-level documentation and developer experience
+
+💡 As a recruiter, you’ll see that I can:
+
+* Build **scalable, user-focused applications**
+* Design and optimize **relational data models**
+* Deliver **secure authentication and robust APIs**
+* Deploy and maintain **production-ready applications**
+
+---
+
