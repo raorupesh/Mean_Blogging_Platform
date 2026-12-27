@@ -1,4 +1,6 @@
-# <img src="docs/branding/project-icon.png" width="44" alt=""> Mean: A Medium-like Blogging Platform
+![Mean project preview](docs/branding/github-social-preview.png)
+
+# Mean: A Medium-like Blogging Platform
 
 A modern **blogging platform** built with **Next.js 14, Neon PostgreSQL, and Resend**, featuring **authentication, call scheduling, and a clean developer experience**.  
 
